@@ -1,0 +1,9 @@
+{
+  "name": "The Capital Guru",
+  "description": "Premium Indian F&O trading signals platform with institutional-grade intelligence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
